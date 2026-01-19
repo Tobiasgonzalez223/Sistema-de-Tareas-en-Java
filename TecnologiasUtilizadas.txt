@@ -1,0 +1,7 @@
+Lenguaje de programacion --> JAVA
+Framework --> SPRING BOOT (JPA + HIBERNATE)
+Herramienta de gestion y construccion de proyectos --> MAVEN
+Dependencias usadas con SPRING BOOT --> SPRING DATA JPA
+				    --> MYSQL DRIVER
+				    --> LOMBOK
+Base de datos --> MYQL WORKBENCH
